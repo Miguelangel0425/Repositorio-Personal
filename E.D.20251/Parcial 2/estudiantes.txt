@@ -1,0 +1,7 @@
+8976	2	Juan
+3456	12	Pepe
+425	12.5	Miguel Angel
+2341	14.6	Lennon Arias
+124	15.4	kenai Ramirez
+8762	19	Ken
+9876	20	pato
